@@ -1,2 +1,1 @@
-# Learning-HTML
-This is another start python is doing great.
+Started my coding journey with Python, now exploring the world of HTML! 🚀 Learning, experimenting, and building one line at a time.
